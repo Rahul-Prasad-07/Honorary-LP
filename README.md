@@ -1,8 +1,49 @@
-# Honoris: Institutional DeFi Fee Distribution Protocol on Solana
+<h2 align="center"> Honoris </h2>
+
+<p align="center">
+  <strong>Institutional DeFi Fee Distribution Protocol on Solana </strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" alt="Solana"/>
+  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white" alt="Ethereum"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Cypherpunk%20Hackathon-FF6B35?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cypherpunk Hackathon"/>
+  <img src="https://img.shields.io/badge/Mastercard%20Side%20Track-EB001B?style=for-the-badge&logo=mastercard&logoColor=white" alt="Mastercard Side Track"/>
+</p>
 
 This repository delivers a **revolutionary "Honorary LP" module** that transforms Web3 token fundraising into sustainable, equitable capital markets on Solana. It enables any startup to capture trading fees from Meteora DAMM v2 pools exclusively in stablecoins, distributing them pro-rata to investors based on locked Streamflow allocations—creating a flywheel of loyalty, liquidity, and long-term value in the internet capital ecosystem.
 
+<img width="2598" height="935" alt="image" src="https://github.com/user-attachments/assets/76c6a1eb-608b-44b0-bf65-5b61848115ce" />
+
+
 The module is **production-ready and deployable independently**, leveraging external CP-AMM and Streamflow programs via CPI. All logic is Anchor-compatible with zero unsafe blocks. Comprehensive end-to-end tests validate the full initialize → claim → distribute flow against live external programs.
+
+## 🏆 Cypherpunk Sidetrack Submission: OnePiece Labs x Superteam Korea
+
+**Project Name**: Honoris  
+**Team**: Rahul Prasad (Solo Builder)  
+**Location**: India (Open to collaboration with Korean builders)  
+**Submission Track**: OnePiece Labs x Superteam Korea Sidetrack  
+
+### Why Honoris Fits This Bounty
+Honoris is a production-ready Solana module that revolutionizes Web3 token fundraising by enabling equitable, sustainable capital markets. It directly addresses the hackathon's focus on impactful Web3 solutions:
+
+- **Functionality**: Fully tested with end-to-end Bankrun tests, Anchor-compatible, deployable on mainnet.
+- **Impact**: Transforms volatile token launches into stable, incentive-aligned systems, benefiting startups and investors in internet capital markets.
+- **Novelty**: Unique quote-only fee distribution with real-time Streamflow integration – no other solution combines this.
+- **Design & UX**: Modular API for seamless integration, with clear documentation and examples.
+- **Extensibility**: Configurable for any Solana project, scalable to thousands of users via pagination.
+
+This project aligns with OnePiece Labs' mission to support early-stage Web3 startups, offering mentorship-ready innovation for Korea's growing community.
+
+### Quick Pitch
+Honoris solves the "sell-and-run" problem in Web3 by capturing trading fees and distributing them fairly, creating a flywheel of loyalty and liquidity. Built on Solana for speed and low costs, it's the blueprint for sustainable token economics.
+
+**Demo/Test Link**: [GitHub Repo](https://github.com/Rahul-Prasad-07/star-honorary-fee-module) – Run `yarn test:full:bankrun` for full integration tests.  
+**Live Deployment**: Ready for mainnet via Anchor deploy.  
+**Tech Stack**: Rust (Anchor), TypeScript (Tests), Solana.  
 
 ---
 
@@ -26,35 +67,44 @@ The Honorary LP Module revolutionizes Web3 capital formation:
 
 ---
 
-## 🌟 Why Honoris is the Best Fit for the Cypherpunk Hackathon Mastercard Side Track
 
-Honoris perfectly aligns with the "Institutional DeFi Horizons" theme by bridging traditional finance with Solana, focusing on stablecoins, custody, payments, and tokenization. Here's why it's an ideal submission and why it should win:
+<img width="1210" height="668" alt="image" src="https://github.com/user-attachments/assets/ba321076-01c8-42d2-ac52-dd7f5439b446" />
 
-##### 1. **Institutional Viability: Addressing Core Needs**
-   - **Custody Solutions**: PDA-owned positions provide institutional-grade custody without third-party risks—deterministic addresses ensure secure, self-managed treasuries.
-   - **Stablecoin Settlement**: Exclusive USDC fee accrual creates a risk-free settlement layer for institutional transfers, reducing volatility and IL exposure.
-   - **Compliance & Privacy**: On-chain distributions with Streamflow integration support regulatory frameworks like GDPR, enabling confidential yet auditable transactions.
-   - **Real-World Asset Tokenization**: Tokenizes institutional investments via vesting allocations, allowing bonds/securities-like rewards in DeFi.
 
-##### 2. **Only Possible on Solana: Leveraging Unique Advantages**
-   - **High-Speed Settlement**: 24h cranks and pagination exploit Solana's sub-second transactions for efficient, low-cost cross-border payments—far superior to traditional rails.
-   - **Scalable Infrastructure**: Handles thousands of investors via pagination, making it viable for large institutional rounds.
-   - **Interoperability**: CPI integration with external programs (CP-AMM, Streamflow) demonstrates Solana's composability for institutional DeFi stacks.
-   - **Cost Efficiency**: Near-zero fees for distributions, enabling micro-payments and broad adoption.
+## 🌟 Why This is the Best Use Case and Solution for Startups and the Web3 Ecosystem
 
-##### 3. **Market Impact: Driving Institutional Adoption**
-   - **Fundraising Revolution**: Institutions can now participate in Web3 token sales with guaranteed, equitable returns—lowering barriers and attracting traditional capital.
-   - **Ecosystem Growth**: Promotes healthier DeFi by rewarding long-term holding, reducing market volatility, and building trust for mass adoption.
-   - **Global Reach**: Cross-border stablecoin payments via Solana enable institutions to operate worldwide, democratizing access to DeFi.
-   - **Potential Scale**: Could tokenize billions in institutional treasuries, creating a flywheel for real-world asset integration.
+In the high-stakes world of internet capital markets, where Web3 startups battle volatility, trust issues, and unsustainable token economics, this Honorary LP Module emerges as the **ultimate solution** for equitable, scalable fundraising. Here's why it's the game-changer every serious Web3 project needs:
 
-##### 4. **Winning Pitch Elements**
-   - **Innovative Approach**: Combines stablecoin custody, vesting-based rewards, and permissionless settlement—unique in institutional DeFi.
-   - **Real-World Demo**: Full test suite with Bankrun validates end-to-end flows, proving deployability.
-   - **Institutional Bonus**: Designed for banks/funds, with parameters for compliance (e.g., daily caps, min payouts).
-   - **Future Vision**: Extends to broader tokenization, setting a standard for Solana's institutional DeFi future.
+##### 1. **Unmatched Incentive Alignment for Long-Term Capital Formation**
+   - **Solves**: The "sell-and-run" problem crippling Web3 markets—investors dump tokens post-vesting, crashing prices and eroding trust.
+   - **Our Edge**: Ties fee distributions directly to locked Streamflow balances, creating a powerful incentive flywheel. Investors earn more by holding longer, stabilizing markets and fostering genuine loyalty.
+   - **Impact**: Transforms speculative trading into sustainable capital markets, where every trade builds shared wealth.
 
-In summary, Honoris isn't just a project—it's the **missing link** for institutions entering Web3. By solving custody, settlement, and tokenization challenges uniquely on Solana, it paves the way for mainstream DeFi adoption. This is why Honoris deserves to win the Mastercard Side Track: it delivers tangible, institutional-grade value that only Solana can enable.
+##### 2. **Risk-Free Revenue Generation with Zero Impermanent Loss**
+   - **Solves**: Startups can't afford IL risks in volatile markets, limiting their ability to participate in liquidity provision.
+   - **Our Edge**: PDA-owned positions accrue fees **exclusively in stablecoins** (e.g., USDC), eliminating downside risk entirely. Capture trading fees without staking treasury capital.
+   - **Impact**: Turns liquidity provision into a profit center, enabling startups to bootstrap sustainable revenue from day one.
+
+##### 3. **Permissionless, Trust-Minimized Distribution**
+   - **Solves**: Centralized distributions breed manipulation, delays, and disputes—major trust killers in capital markets.
+   - **Our Edge**: 24h distribution crank is fully permissionless; anyone can trigger it. On-chain Streamflow integration ensures mathematically precise, auditable payouts with no single point of failure.
+   - **Impact**: Builds institutional-grade trust, attracting sophisticated capital and reducing fundraising friction in Web3.
+
+##### 4. **Scalable and Customizable for Any Market Participant**
+   - **Solves**: Web3 tools are often too rigid for startups or too complex for real-world adoption.
+   - **Our Edge**: Configurable parameters (investor shares, caps, thresholds) adapt to any project's needs. Pagination scales to thousands of investors, integrating seamlessly with existing workflows.
+   - **Impact**: Democratizes advanced DeFi for all market sizes, from solo founders to ecosystem tokens.
+
+##### 5. **Differentiation and Competitive Moat in Internet Capital Markets**
+   - **Solves**: Saturated markets where projects struggle to stand out with only speculative promises.
+   - **Our Edge**: Delivers **real, on-chain yield** from every trade—tangible returns beyond price appreciation. In a hype-filled space, this provides genuine economic value.
+   - **Impact**: Attracts yield-seeking investors, boosts liquidity, and positions projects as innovative leaders in equitable capital formation.
+
+##### 6. **Broader Ecosystem Transformation**
+   - **For Web3 Markets**: Promotes healthier token economics by rewarding long-term participation, reducing volatility, and encouraging utility-driven growth.
+   - **For Startups**: Lowers entry barriers, democratizes DeFi primitives, and empowers innovators to focus on vision rather than mechanics.
+
+**Bottom Line**: This isn't just a tool—it's the foundation for **fair, sustainable internet capital markets on Solana**. No other solution combines quote-only safety, permissionless distribution, and real-time vesting integration in such a robust, deployable package. For startups aiming to thrive in Web3, this is the blueprint for success.
 
 ---
 
