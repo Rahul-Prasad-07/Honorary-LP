@@ -1,7 +1,8 @@
+
 <h2 align="center"> Honoris </h2>
 
 <p align="center">
-  <strong>Institutional DeFi Fee Distribution Protocol on Solana </strong>
+  <strong>Real Estate-Linked Yield Distribution Module on Solana </strong>
 </p>
 
 <p align="center">
@@ -10,40 +11,36 @@
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Cypherpunk%20Hackathon-FF6B35?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cypherpunk Hackathon"/>
-  <img src="https://img.shields.io/badge/Mastercard%20Side%20Track-EB001B?style=for-the-badge&logo=mastercard&logoColor=white" alt="Mastercard Side Track"/>
 </p>
 
-This repository delivers a **revolutionary "Honorary LP" module** that transforms Web3 token fundraising into sustainable, equitable capital markets on Solana. It enables any startup to capture trading fees from Meteora DAMM v2 pools exclusively in stablecoins, distributing them pro-rata to investors based on locked Streamflow allocations—creating a flywheel of loyalty, liquidity, and long-term value in the internet capital ecosystem.
+This repository delivers **Honoris**, a revolutionary module that transforms real estate tokenization into sustainable, equitable Real-World Asset (RWA) markets on Solana. It enables property owners and platforms to capture trading fees from Meteora DAMM v2 pools exclusively in stablecoins, distributing them pro-rata to fractional investors based on locked Streamflow allocations—creating a flywheel of loyalty, liquidity, and long-term value in the real estate ecosystem.
 
 <img width="2598" height="935" alt="image" src="https://github.com/user-attachments/assets/76c6a1eb-608b-44b0-bf65-5b61848115ce" />
 
 
 The module is **production-ready and deployable independently**, leveraging external CP-AMM and Streamflow programs via CPI. All logic is Anchor-compatible with zero unsafe blocks. Comprehensive end-to-end tests validate the full initialize → claim → distribute flow against live external programs.
 
-## 🏆 Cypherpunk Sidetrack Submission: OnePiece Labs x Superteam Korea
+**Hackathon Submission**: This project is submitted to the Solana Colosseum Hackathon under the "Real Estate & RWA Innovation with Solana" track, partnered with Junot. It addresses "Real Estate-Linked Loyalty & Yield Models" by enabling programmable yield from property-related token trading and engagement.
 
-**Project Name**: Honoris  
-**Team**: Rahul Prasad (Solo Builder)  
-**Location**: India (Open to collaboration with Korean builders)  
-**Submission Track**: OnePiece Labs x Superteam Korea Sidetrack  
+---
 
-### Why Honoris Fits This Bounty
-Honoris is a production-ready Solana module that revolutionizes Web3 token fundraising by enabling equitable, sustainable capital markets. It directly addresses the hackathon's focus on impactful Web3 solutions:
+## 🎯 Problem Statement & Solution
 
-- **Functionality**: Fully tested with end-to-end Bankrun tests, Anchor-compatible, deployable on mainnet.
-- **Impact**: Transforms volatile token launches into stable, incentive-aligned systems, benefiting startups and investors in internet capital markets.
-- **Novelty**: Unique quote-only fee distribution with real-time Streamflow integration – no other solution combines this.
-- **Design & UX**: Modular API for seamless integration, with clear documentation and examples.
-- **Extensibility**: Configurable for any Solana project, scalable to thousands of users via pagination.
+### The Challenge
+Real estate RWA projects face critical barriers in tokenized markets:
+- **Fee Capture Without Risk**: Accrue trading fees from AMM pools for tokenized properties without impermanent loss exposure
+- **Fair Distribution**: Reward fractional investors proportionally based on locked vesting allocations
+- **Trust & Transparency**: Ensure permissionless, tamper-proof distributions for property yields
+- **Economic Stability**: Protect against base token volatility with quote-only economics
+- **Scalable Incentives**: Build sustainable revenue streams that align property owners, investors, and platforms
 
-This project aligns with OnePiece Labs' mission to support early-stage Web3 startups, offering mentorship-ready innovation for Korea's growing community.
-
-### Quick Pitch
-Honoris solves the "sell-and-run" problem in Web3 by capturing trading fees and distributing them fairly, creating a flywheel of loyalty and liquidity. Built on Solana for speed and low costs, it's the blueprint for sustainable token economics.
-
-**Demo/Test Link**: [GitHub Repo](https://github.com/Rahul-Prasad-07/star-honorary-fee-module) – Run `yarn test:full:bankrun` for full integration tests.  
-**Live Deployment**: Ready for mainnet via Anchor deploy.  
-**Tech Stack**: Rust (Anchor), TypeScript (Tests), Solana.  
+### Our Solution
+Honoris revolutionizes real estate tokenization:
+- **PDA-Controlled Quote-Only Position**: Zero IL risk, stablecoin-only fee accrual from property token pools
+- **Real-Time Streamflow Integration**: Pro-rata payouts tied to locked balances for fractional ownership
+- **Permissionless 24h Crank**: Automated, trust-minimized daily distributions
+- **Deterministic Architecture**: No external dependencies or signer risks
+- **Enterprise-Grade Security**: Comprehensive invariants and audit-ready code
 
 ---
 
@@ -67,8 +64,8 @@ The Honorary LP Module revolutionizes Web3 capital formation:
 
 ---
 
-
 <img width="1210" height="668" alt="image" src="https://github.com/user-attachments/assets/ba321076-01c8-42d2-ac52-dd7f5439b446" />
+
 
 
 ## 🌟 Why This is the Best Use Case and Solution for Startups and the Web3 Ecosystem
@@ -108,37 +105,37 @@ In the high-stakes world of internet capital markets, where Web3 startups battle
 
 ---
 
-## 💡 Value in the Web3 Ecosystem
+## 💡 Value in the Real Estate RWA Ecosystem
 
-This module addresses core challenges in internet capital markets:
+This module addresses core challenges in tokenized real estate markets:
 
 - **Incentive Alignment**: Reduces sell pressure by rewarding locked holders with ongoing fees, creating a flywheel for loyalty and trading volume.
-- **Liquidity Amplification**: Fee-sharing attracts more participants, increasing pool activity and token utility.
+- **Liquidity Amplification**: Fee-sharing attracts more participants, increasing pool activity and property token utility.
 - **Trust Building**: Offers real, on-chain returns beyond speculation, fostering community and credibility.
-- **Risk Mitigation**: Lowers fundraising risks for startups while providing investors with sustainable yield.
-- **Market Stability**: Promotes equitable, long-term growth in volatile Web3 environments.
+- **Risk Mitigation**: Lowers property tokenization risks for owners while providing investors with sustainable yield.
+- **Market Stability**: Promotes equitable, long-term growth in volatile RWA environments.
 
 ---
 
-## 🚀 General Usage for Web3 Projects
+## 🚀 General Usage for Real Estate RWA Projects
 
-#### How Any Startup/Company Can Use This
-1. **Fundraising Revolution**:
-   - Launch token sales with vested allocations (via Streamflow).
-   - Set up liquidity pools (e.g., $YOURTOKEN/USDC on Meteora).
-   - Deploy this module for honorary positions capturing trading fees.
-   - **Result**: Fees become shared revenue, rewarding long-term holders and stabilizing markets.
+#### How Any Property Owner/Platform Can Use Honoris
+1. **Tokenized Property Fundraising**:
+   - Tokenize a luxury property (e.g., via Junot's expertise) and sell fractional shares with vested allocations (via Streamflow).
+   - Set up liquidity pools for property tokens (e.g., $PROPERTYTOKEN/USDC on Meteora).
+   - Deploy Honoris for honorary positions capturing trading fees.
+   - **Result**: Fees become shared revenue, rewarding long-term property holders and stabilizing token values.
 
-2. **For Any Web3 Project**:
-   - **Step 1**: Create token and pool.
+2. **For Any Real Estate RWA Project**:
+   - **Step 1**: Tokenize property and create pool.
    - **Step 2**: Initialize honorary position with `initialize_policy`.
    - **Step 3**: Run daily cranks via keeper bots calling `distribute_fees`.
-   - **Step 4**: Investors receive payouts based on locked amounts.
-   - **Example**: DeFi protocols can reward stakers with swap fees, creating sustainable incentives.
+   - **Step 4**: Fractional owners receive payouts based on locked amounts.
+   - **Example**: A tokenized apartment complex could reward stakers with trading fees, creating sustainable incentives for property investment.
 
 3. **Customization**:
    - Configurable investor shares (e.g., 90%), daily caps, min payouts.
-   - Compatible with any Solana token in DAMM v2 pools.
+   - Compatible with any Solana token in DAMM v2 pools for property assets.
 
 ---
 
@@ -228,9 +225,9 @@ sequenceDiagram
 ```
 
 ### Real Example
-**Pool**: SOL/USDC with a project as creator
-- **Honorary Position**: Price range 100-200 ticks, accrues ~50K USDC daily in fees
-- **Investors**: 5 investors with Streamflow streams totaling 1M USDC initial allocation
+**Pool**: $PROPERTY/USDC for a tokenized luxury apartment in Paris (via Junot)
+- **Honorary Position**: Price range 100-200 ticks, accrues ~50K USDC daily in fees from property token trading
+- **Fractional Owners**: 5 investors with Streamflow streams totaling 1M USDC initial allocation
 - **Day 1 Distribution**:
   - Total locked: 800K USDC (20% unlocked)
   - Eligible investor share: 80% (min of 90% policy, 80% locked ratio)
@@ -565,7 +562,32 @@ anchor idl init --filepath target/idl/honorary_lp.json [PROGRAM_ID]
 
 ---
 
-## 📞 Contact & Project Fulfillment
+## 🏆 Hackathon Submission: Solana Colosseum & Superteam Earn
+
+This project is submitted to the **Solana Colosseum Hackathon** under the "Real Estate & RWA Innovation with Solana" track, partnered with **Junot** – a leading French/Belgian real estate agency specializing in luxury properties.
+
+### How Honoris Fits the Track
+Honoris directly addresses **"Real Estate-Linked Loyalty & Yield Models"** by enabling programmable yield from property-related token trading and engagement. It transforms tokenized real estate into sustainable RWA markets by:
+
+- **Tokenized Real Estate Investment Vehicles**: Distributes trading fees from fractional property shares to investors, creating liquid secondary markets with ongoing rewards.
+- **Real Estate-Linked Loyalty & Yield Models**: Generates programmable yield from every property token trade, incentivizing long-term holding and engagement.
+- **RWA Collateralization Protocols**: Property tokens can serve as collateral, with Honoris providing yield distributions to enhance liquidity.
+
+### Judging Criteria Alignment
+- **Practical Application**: Solves real real estate pain points like illiquidity and lack of ongoing incentives in tokenized properties.
+- **Blockchain Relevance**: Solana is integral – uses DAMM v2 for fee accrual, Streamflow for vesting, and Anchor for secure, scalable distributions.
+- **Adoptability**: Usable by property owners (e.g., Junot clients), scalable for large portfolios, and attractive to institutional investors seeking yield.
+- **Innovation & Impact**: Introduces equitable, trust-minimized yield models to real estate, potentially revolutionizing property finance globally.
+
+### Submission Details
+- **Hackathon**: Solana Colosseum (Real Estate & RWA Track)
+- **Platform**: Also submitted to Superteam Earn for broader visibility
+- **Demo**: Full end-to-end tests validate the flow; ready for deployment
+- **Team**: Solo developer with expertise in Solana, Anchor, and DeFi
+
+**Contact for Judging/Collaboration**: Ready for mentorship from Junot and further integration discussions!
+
+---
 
 This module **completely fulfills** the DAMM v2 Honorary Quote-Only Fee Position + 24h Distribution Crank requirements:
 
